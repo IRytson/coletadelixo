@@ -1,0 +1,1 @@
+Abra index.html para testar. Para instalar no Android, hospede todos os arquivos em HTTPS e abra no Chrome. Registros locais, sem servidor. Calendário ilustrativo.
